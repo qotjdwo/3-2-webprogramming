@@ -1,3 +1,6 @@
-node_modules/
+# .gitignore 파일 내용
+node_modules
+/dist
+/logs
+# 기타 OS 생성 파일
 .DS_Store
-dist/
